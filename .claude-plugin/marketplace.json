@@ -1,0 +1,13 @@
+{
+    "name": "lvkit-standalone-marketplace",
+    "owner": {
+        "name": "Lenny Vigeon"
+    },
+    "plugins": [
+        {
+            "name": "lvkit",
+            "source": "./",
+            "description": "Bunch of skills for me."
+        }
+    ]
+}

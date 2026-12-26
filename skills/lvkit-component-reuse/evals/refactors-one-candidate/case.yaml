@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: refactors-one-candidate
+expected_outcome: |
+  EmptyState is created and used in the 3 pages, the plan and registry are updated, and the other candidates are left alone.
+context:
+  scaffold_script: place-files.sh

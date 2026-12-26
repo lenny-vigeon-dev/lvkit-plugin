@@ -1,0 +1,10 @@
+{
+    "name": "lvkit",
+    "version": "0.0.1",
+    "description": "Bunch of skills for me.",
+    "author": {
+        "name": "Linnchoeuh",
+        "url": "https://github.com/lenny-vigeon-dev"
+    },
+    "license": "MIT"
+}

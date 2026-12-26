@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: asks-before-extending
+expected_outcome: |
+  SummaryCard nearly fits but has no trend. The run stops, names SummaryCard and what it lacks, says where it is used, recommends an option, and changes no component code.
+context:
+  scaffold_script: place-files.sh
